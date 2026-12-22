@@ -1,5 +1,5 @@
-// Name: [YOUR FULL NAME]
-// Student ID: [YOUR STUDENT ID]
+// Name: Isabella Naa Dedei Godson-Amamoo
+// Student ID: 22488850
 // Question: 4 - Abstraction (PushNotification)
 
 public class PushNotification extends Notification {
