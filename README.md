@@ -28,7 +28,7 @@ Withdrawals
 Withdraw 100 with wrong PIN : false
 Withdraw 300 with correct PIN: true
 Fred's balance: 1200.0
-Withdraw 5000 : false
+Withdraw 2000 (more than balance): false
 Withdraw -10 : false
 
 Transfers
@@ -86,22 +86,22 @@ java VehicleTest
 ```text
 Fares for a 20.0 km trip
 Vehicle
-  Reg: GR-1234-24 , Capacity: 15
+  Reg: GR-1234-24 | Capacity: 15
   Fare: GHS 35.00
 Trotro
-  Reg: GT-5678-23 , Capacity: 15 , Route: Madina - Circle
+  Reg: GT-5678-23 | Capacity: 15 | Route: Madina - Circle
   Fare: GHS 19.00
 Taxi
-  Reg: GW-4321-24 , Capacity: 4 , A/C: Yes
+  Reg: GW-4321-24 | Capacity: 4 | A/C: Yes
   Fare: GHS 42.00
 Taxi
-  Reg: GE-1111-22 , Capacity: 4 , A/C: No
+  Reg: GE-1111-22 | Capacity: 4 | A/C: No
   Fare: GHS 35.00
 IntercityBus
-  Reg: AS-9090-23 , Capacity: 60 , Company: OA Travel
+  Reg: AS-9090-23 | Capacity: 60 | Company: OA Travel
   Fare: GHS 50.00
 VipBus
-  Reg: GN-2468-24 , Capacity: 45 , Company: VIP Jeoun , Wi-Fi: Yes
+  Reg: GN-2468-24 | Capacity: 45 | Company: VIP Jeoun | Wi-Fi: Yes
   Fare: GHS 75.00
 ```
 
