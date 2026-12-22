@@ -1,4 +1,4 @@
-// Name: ISABELLA NAA DEDEI GODSON-fredMOO
+// Name: ISABELLA NAA DEDEI GODSON-AMAMOO
 // Student ID: 22488850
 // Question: 1 - Encapsulation (WalletTest)
 
