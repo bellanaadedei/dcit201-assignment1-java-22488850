@@ -17,7 +17,7 @@ public class WalletTest {
         System.out.println("Withdraw 100 with wrong PIN : " + fred.withdraw(100, "0000"));
         System.out.println("Withdraw 300 with correct PIN: " + fred.withdraw(300, "1234"));
         System.out.println("Fred's balance: " + fred.getBalance());
-        System.out.println("Withdraw 5000 : " + fred.withdraw(5000, "1234"));
+        System.out.println("Withdraw 2000 (more than balance): " + fred.withdraw(2000, "1234"));
         System.out.println("Withdraw -10 : " + fred.withdraw(-10, "1234"));
 
         System.out.println("\nTransfers");
